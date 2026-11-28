@@ -1,0 +1,15 @@
+name: "Numeric Summary"
+description: "Summarize a supplied list of package sizes or other finite numeric metrics into deterministic count, min, max, sum, and mean outputs for CI reporting."
+inputs:
+  payload:
+    description: "JSON payload consumed by the action"
+    required: true
+outputs:
+  result:
+    description: "Compact JSON result produced by the action"
+runs:
+  using: "node24"
+  main: "index.js"
+branding:
+  icon: "check-circle"
+  color: "blue"
